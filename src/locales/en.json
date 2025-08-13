@@ -1,0 +1,109 @@
+{
+  "app": {
+    "title": "SK8PRO",
+    "subtitle": "Daily tips and objectives — street art style, focused progress."
+  },
+  "header": {
+    "streak": "Streak:",
+    "streakDays": "days",
+    "compact": "Compact"
+  },
+  "dailyObjective": {
+    "title": "Daily Objective",
+    "placeholder": "Choose your objective",
+    "selectMessage": "Choose an objective to focus on today.",
+    "markDone": "Mark done",
+    "markUndone": "Mark undone",
+    "logSession": "Log session",
+    "logSessionTooltip": "Add a tally to today",
+    "completed": "completed"
+  },
+  "tips": {
+    "title": "Tips",
+    "searchPlaceholder": "Search tips",
+    "allTags": "All tags",
+    "allDifficulties": "All",
+    "addTipPlaceholder": "Add a tip — short and punchy",
+    "addTip": "Add Tip"
+  },
+  "objectives": {
+    "title": "Objectives",
+    "addTitle": "Title",
+    "addTitlePlaceholder": "e.g., 10 clean ollies",
+    "addDueDate": "Due date",
+    "addDifficulty": "Difficulty",
+    "addDescription": "Description",
+    "addDescriptionPlaceholder": "Notes to future-you",
+    "addTags": "Tags",
+    "addObjective": "Add Objective",
+    "setAsDaily": "Set as Daily",
+    "remove": "Remove",
+    "untitled": "Untitled objective"
+  },
+  "timer": {
+    "title": "Session Timer",
+    "focusBlock": "Focus block (e.g., 10–20 min)",
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "finish": "Finish",
+    "footer": "Finishing or marking the daily objective adds to your session tally and streak."
+  },
+  "randomizer": {
+    "title": "Trick Randomizer",
+    "result": "Result",
+    "placeholder": "Tap spin to pick a trick or focus",
+    "spin": "Spin",
+    "spinning": "Spinning...",
+    "footer": "Uses current tag filter for flavor."
+  },
+  "chart": {
+    "title": "Last 7 Days"
+  },
+  "help": {
+    "title": "How to use",
+    "step1": "Pick a <strong>Daily Objective</strong> and mark it done when you land it.",
+    "step2": "Use the <strong>Timer</strong> for focused blocks (10–20 mins works great).",
+    "step3": "Log sessions or finish the daily to feed your <strong>streak</strong>.",
+    "step4": "Filter and add your own <strong>Tips</strong>. Randomizer can inspire today's focus.",
+    "step5": "Everything is saved locally in your browser. No account required."
+  },
+  "footer": "Street art theme — keep skating, stay safe, progress daily.",
+  "weekDays": {
+    "sun": "Sun",
+    "mon": "Mon", 
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat"
+  },
+  "difficulties": {
+    "facil": "Easy",
+    "medio": "Medium",
+    "dificil": "Hard"
+  },
+  "tags": {
+    "warmup": "warmup",
+    "flatground": "flatground",
+    "stairs": "stairs",
+    "rail": "rail",
+    "ledge": "ledge",
+    "balance": "balance",
+    "switch": "switch",
+    "fakie": "fakie",
+    "safety": "safety",
+    "maintenance": "maintenance",
+    "filming": "filming"
+  },
+  "placeholders": {
+    "selectTag": "Tag",
+    "selectDiff": "Diff"
+  },
+  "skateboard": {
+    "title": "3D Skateboard Model",
+    "description": "High-quality GLB skateboard model - hover to interact, drag to rotate",
+    "viewFull": "View Full 3D Experience",
+    "backToMain": "Back to Main"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "app": {
+    "title": "SK8PRO",
+    "subtitle": "Consejos y objetivos diarios — estilo arte urbano, progreso enfocado."
+  },
+  "header": {
+    "streak": "Racha:",
+    "streakDays": "días",
+    "compact": "Compacto"
+  },
+  "dailyObjective": {
+    "title": "Objetivo Diario",
+    "placeholder": "Elige tu objetivo",
+    "selectMessage": "Elige un objetivo para enfocarte hoy.",
+    "markDone": "Marcar hecho",
+    "markUndone": "Desmarcar",
+    "logSession": "Registrar sesión",
+    "logSessionTooltip": "Añadir un punto al día de hoy",
+    "completed": "completado"
+  },
+  "tips": {
+    "title": "Tips",
+    "searchPlaceholder": "Buscar tips",
+    "allTags": "Todas las etiquetas",
+    "allDifficulties": "Todas",
+    "addTipPlaceholder": "Añadir un tip — corto y directo",
+    "addTip": "Añadir Tip"
+  },
+  "objectives": {
+    "title": "Objetivos",
+    "addTitle": "Título",
+    "addTitlePlaceholder": "ej., 10 ollies limpios",
+    "addDueDate": "Fecha límite",
+    "addDifficulty": "Dificultad",
+    "addDescription": "Descripción",
+    "addDescriptionPlaceholder": "Notas para el futuro",
+    "addTags": "Etiquetas",
+    "addObjective": "Añadir Objetivo",
+    "setAsDaily": "Establecer como Diario",
+    "remove": "Eliminar",
+    "untitled": "Objetivo sin título"
+  },
+  "timer": {
+    "title": "Cronómetro de Sesión",
+    "focusBlock": "Bloque de concentración (ej., 10–20 min)",
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "reset": "Reiniciar",
+    "finish": "Terminar",
+    "footer": "Terminar o marcar el objetivo diario añade a tu racha y registro de sesiones."
+  },
+  "randomizer": {
+    "title": "Aleatorizador de Trucos",
+    "result": "Resultado",
+    "placeholder": "Presiona girar para elegir un truco o enfoque",
+    "spin": "Girar",
+    "spinning": "Girando...",
+    "footer": "Usa el filtro de etiquetas actual para el sabor."
+  },
+  "chart": {
+    "title": "Últimos 7 Días"
+  },
+  "help": {
+    "title": "Cómo usar",
+    "step1": "Elige un <strong>Objetivo Diario</strong> y márcalo como hecho cuando lo logres.",
+    "step2": "Usa el <strong>Cronómetro</strong> para bloques concentrados (10–20 mins funciona genial).",
+    "step3": "Registra sesiones o termina el diario para alimentar tu <strong>racha</strong>.",
+    "step4": "Filtra y añade tus propios <strong>Tips</strong>. El aleatorizador puede inspirar el enfoque de hoy.",
+    "step5": "Todo se guarda localmente en tu navegador. No se requiere cuenta."
+  },
+  "footer": "Tema arte urbano — sigue patinando, cuídate, progresa cada día.",
+  "weekDays": {
+    "sun": "Dom",
+    "mon": "Lun", 
+    "tue": "Mar",
+    "wed": "Mié",
+    "thu": "Jue",
+    "fri": "Vie",
+    "sat": "Sáb"
+  },
+  "difficulties": {
+    "facil": "Fácil",
+    "medio": "Medio",
+    "dificil": "Difícil"
+  },
+  "tags": {
+    "warmup": "calentamiento",
+    "flatground": "flatground",
+    "stairs": "stairs",
+    "rail": "rail",
+    "ledge": "ledge",
+    "balance": "balance",
+    "switch": "switch",
+    "fakie": "fakie",
+    "safety": "seguridad",
+    "maintenance": "mantenimiento",
+    "filming": "filmación"
+  },
+  "placeholders": {
+    "selectTag": "Etiqueta",
+    "selectDiff": "Dificultad"
+  },
+  "skateboard": {
+    "title": "Modelo 3D de Skateboard",
+    "description": "Modelo GLB de alta calidad - hover para interactuar, arrastra para rotar",
+    "viewFull": "Ver Experiencia 3D Completa",
+    "backToMain": "Volver al Inicio"
+  }
+}
